@@ -1,1 +1,2 @@
-[Add path in server for new domain name](https://github.com/tmurvv/private-server/wiki/Add-path-for-new-website)
+[Add path in server for new domain name](https://github.com/tmurvv/private-server/wiki/Add-path-for-new-website)  
+[Link Domain Name](https://github.com/tmurvv/private-server/wiki/Link-domain-name-to-server-(A%E2%80%90record))
