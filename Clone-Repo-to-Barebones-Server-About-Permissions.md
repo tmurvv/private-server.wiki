@@ -5,6 +5,6 @@ create dir on server and make sure to chown it
 ```
 chown -R user:user /apps
 ```
-git clone [http://repo] /target-dir
+git clone [http://repo] target-dir
 
 You will be prompted for username (tmurvv) and password (token you generated)
