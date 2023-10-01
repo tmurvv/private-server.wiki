@@ -1,1 +1,1 @@
-It looks like Zoho provides the best service and it excellent to use.
+Currently using FastMail. oct 2023
